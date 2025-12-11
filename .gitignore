@@ -1,0 +1,6 @@
+.claude/
+.DS_Store
+node_modules/
+
+# Large SVG files (using PNGs instead)
+*.svg
